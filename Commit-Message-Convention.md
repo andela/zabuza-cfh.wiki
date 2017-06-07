@@ -36,8 +36,8 @@ Any line cannot be longer than a 100 characters, meaning be concise.
 
 **Message Footer** This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. It should be written as:
 
-`Start #345`
+`[Start #345]`
 
 or in a case of multiple issues:
 
-`Finishes #5438233, #5891837, #4988398`
+`[Finishes #5438233, #5891837, #4988398]`
